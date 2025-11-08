@@ -1,0 +1,15 @@
+# Git Ignore File for MERN Project
+
+# Dependencies
+**/node_modules
+dist
+dist-ssr
+*.local
+
+# Production build output
+/moodboard-client/dist
+
+# Environment variables (CRITICAL SECURITY)
+.env
+.env.local
+.env.*.local

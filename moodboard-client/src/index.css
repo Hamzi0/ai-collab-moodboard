@@ -1,0 +1,37 @@
+/* src/index.css */
+:root {
+  /* --- NEW PROFESSIONAL DARK PALETTE --- */
+  --primary-color: #56CCF2; /* Cyan/Light Blue for primary actions */
+  --accent-color: #EB5757;  /* Soft Red for alerts/hover/highlights */
+  --bg-color: #252C36;     /* Dark Navy/Slate for body background */
+  --card-bg: #323B47;      /* Dark Slate for card/panel background */
+  --text-color: #F0F0F0;   /* Light Text */
+  --border-color: #4A5568;  /* Dark Border/Divider */
+  
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern Font */
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Basic Link Style */
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--accent-color); /* Links turn red on hover */
+  text-decoration: underline;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
